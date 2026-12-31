@@ -28,7 +28,22 @@
 | የPython ሰርቨር | ኤፒአይ | [python](examples/python/muyasi.py) |
 | የFlutter መተግበሪያ | የቻት ገጹ | [flutter](examples/flutter/muyasi_page.dart) |
 | የAndroid መተግበሪያ | የቻት ገጹ | [android](examples/android/MuyaSiActivity.kt) |
+| Claude፣ Cursor ወይም ሌላ AI መተግበሪያ | MCP | [ማገናኛ](docs/mcp.md) |
 | ዌብሳይት የለም | የሚጋራ ሊንክ | `https://chat.muyalink.com/chat.php?key=msi_YOUR_KEY` |
+
+## Claudeን ያገናኙ (MCP)
+
+Claude ውስጥ **Settings → Connectors → Add custom connector** ይክፈቱ፤ ይህን ሊንክ ያስገቡ፣ በmuyaSi መለያዎ ይግቡና **ፍቀድ** ይበሉ፦
+
+```
+https://chat.muyalink.com/mcp
+```
+
+ከዚያ የሚፈልጉትን ይጠይቁ፦ «ለሱቄ የmuyaSi ቦት ፍጠርልኝ»፣ «ዋጋዎቻችንን አስተምራት»፣ «muyaSiን በዚህ ፕሮጀክት ውስጥ አስገባልኝ»። [ስለ MCP ተጨማሪ](docs/mcp.md)።
+
+## ያስተምሯት
+
+በየሥራ ዘርፉ (ሱቅ፣ ክሊኒክ፣ ምግብ ቤት፣ ትምህርት ቤትና ሌሎች) የተለመዱ ጥያቄዎችን አስቀድማ ታውቃለች፤ በድርጅትዎ ስም ትመልሳለች። በቦቱ **አስተምራት** ገጽ ላይ የራስዎን መልሶች (ከፈለጉ ብዙ በአንድ ጊዜ) ይጨምሩ፤ የማይፈልጉትን ዝግጁ መልስ ያጥፉ። ሁልጊዜ የእርስዎ መልስ ይቀድማል።
 
 ## ሁለት ቁልፎች
 
@@ -42,6 +57,7 @@
 ## ተጨማሪ
 
 - [የኤፒአይ ዝርዝር](docs/api.md)
+- [MCP፦ Claudeንና ሌሎች AI መተግበሪያዎችን ማገናኘት](docs/mcp.md)
 - [ስክሪፕቱን መቆጣጠር](docs/widget.md)
 
 ጥያቄ ካለዎት፦ info@muyalink.com · 0929656500። የሠራው፦ [Muya Digital Technology](https://digital.muyalink.com)።

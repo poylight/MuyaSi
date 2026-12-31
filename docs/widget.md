@@ -11,8 +11,6 @@ The public key works on the website you registered and its subdomains. Change th
 ```js
 muyaSi.open();   // open the chat
 muyaSi.close();  // close it
-muyaSi.speak();  // say the welcome aloud
-muyaSi.quiet();  // stop the voice
 ```
 
 ```html
@@ -21,8 +19,7 @@ muyaSi.quiet();  // stop the voice
 
 ## Good to know
 
-- Browsers allow sound only after the visitor touches the page, so she speaks at the first touch.
-- Many phones have no Amharic voice. Record your own welcome on the bot's **Voice** page and it is heard everywhere.
+- She answers in writing. Her voice is switched off for now.
 - Photos are looked at on the visitor's own phone. The picture is not sent to us.
 - If your website has a Content-Security-Policy, allow `https://chat.muyalink.com` in `script-src`, `connect-src`, `frame-src` and `media-src`, and allow inline styles in `style-src`.
 

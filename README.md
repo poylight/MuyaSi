@@ -28,7 +28,22 @@ This repository holds the documentation and example code (MIT). The muyaSi servi
 | A Python server | the API | [python](examples/python/muyasi.py) |
 | A Flutter app | the chat page | [flutter](examples/flutter/muyasi_page.dart) |
 | An Android app | the chat page | [android](examples/android/MuyaSiActivity.kt) |
+| Claude, Cursor or another AI app | MCP | [connect](docs/mcp.md) |
 | No website | a link to share | `https://chat.muyalink.com/chat.php?key=msi_YOUR_KEY` |
+
+## Connect Claude (MCP)
+
+In Claude open **Settings → Connectors → Add custom connector**, paste this link, sign in with your muyaSi account and press **Allow**:
+
+```
+https://chat.muyalink.com/mcp
+```
+
+Then ask for what you want: “Create a muyaSi bot for my shop”, “Teach her our prices”, “Put muyaSi in this project”. [More about MCP](docs/mcp.md).
+
+## Teach her
+
+She already knows common questions for each kind of business (shops, clinics, restaurants, schools and more) and answers them in your company's name. On the bot's **Teach** page you can add your own answers, many at once if you like, and switch off any ready answer. Your own answer always comes first.
 
 ## Two keys
 
@@ -50,6 +65,7 @@ sh examples/curl/ask.sh
 ## More
 
 - [API reference](docs/api.md)
+- [MCP: connect Claude and other AI apps](docs/mcp.md)
 - [The script: control her from your page](docs/widget.md)
 - [Security](SECURITY.md)
 

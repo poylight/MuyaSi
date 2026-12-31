@@ -46,7 +46,7 @@ Call it from your server. A request that carries the secret key from a browser i
 
 ## `hello`: the welcome
 
-Send `{}`. You get the company `name`, its language `lang`, the `welcome` text, and `chips` with the first questions. `voice` and `sex` are used by our own widget.
+Send `{}`. You get the company `name`, its language `lang`, the `welcome` text, and `chips` with the first questions. Other fields are used by our own widget.
 
 ## `lead`: leave a message
 

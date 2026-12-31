@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "muyasi": {
+      "type": "http",
+      "url": "https://chat.muyalink.com/mcp"
+    }
+  }
+}
